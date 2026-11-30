@@ -13,6 +13,8 @@ These are tells that make content read as AI-generated. Avoid all of them.
 - Bullet-pointing everything instead of writing it out as prose
 - Colons in post titles (e.g. "X: How Y") — rephrase as a single clause instead
 - Question words leading post titles or descriptions ("How I…", "Why X…", "What Is…") — rephrase as a statement instead. metaDescription is exempt.
+- A comma before "because" ("X, because Y") — never, in any post. Write "X because Y". Search the file for `, because` before finishing and after every edit.
+- A comma before "and" when it joins only two phrases or clauses ("X, and Y") — no comma. Use the comma before "and" only on the last item of a list of three or more ("X, Y, and Z").
 - Title Case applied to short particles in titles (articles, prepositions, conjunctions like "a", "an", "the", "if", "from", "to", "and", "or", "in", "on", "with") — keep these lowercase unless they're the first word
 
 **Opener patterns**
@@ -31,6 +33,7 @@ These are tells that make content read as AI-generated. Avoid all of them.
 - "savvy" as an adjective (e.g., "savvy marketers")
 
 **Phrases**
+- "X is when/where/what/how ..." definitions ("`expires_at` is when the hold ends", "the index is what stops...") — state the fact directly instead ("A hold ends at `expires_at`")
 - "Say goodbye to X and say hello to Y"
 - "It's not X, it's Y" / "It isn't just X, it's actually Y"
 - "Here's the kicker"
