@@ -56,7 +56,7 @@ In the [part 1 example](/blog/hajj-ticket-war-part-1#rules-per-stage) East Java 
 
 Only people who are ready can enter, meaning the health check is passed and the payment is prepared, so the pool is much smaller than 4.8 million. Nobody knows by how much. In the 2026 season, stage 1 absorbed about 74% of the quota and those are people who already had a seat. People scheduled more than 4 years out have no seat to lose and no deadline, so the share who are ready is far lower.
 
-I use three scenarios, 5%, 10% and 25% ready, which are 240k, 480k and 1.2 million people. They are assumptions, not data. With 1k seats, that's 240, 480 and 1,200 people for every seat. The real number is known before the war starts because being ready is recorded in advance, so capacity can be sized from the count instead of from this guess.
+I use three scenarios, 5%, 10% and 25% ready, which are 240k, 480k and 1.2 million people. They are assumptions, not data. With 1k seats, that's 240, 480 and 1.2k people for every seat. The real number is known before the war starts because being ready is recorded in advance, so capacity can be sized from the count instead of from this guess.
 
 People don't arrive evenly. They press the button the moment the stage opens. Say half of them arrive in the first 10 seconds and each sends one seat request, the click that tries to take a seat. That's another assumption.
 
