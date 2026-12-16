@@ -16,6 +16,8 @@ These are tells that make content read as AI-generated. Avoid all of them.
 - A comma before "because" ("X, because Y") — never, in any post. Write "X because Y". Search the file for `, because` before finishing and after every edit.
 - A comma before "and" when it joins only two phrases or clauses ("X, and Y") — no comma. Use the comma before "and" only on the last item of a list of three or more ("X, Y, and Z").
 - Title Case applied to short particles in titles (articles, prepositions, conjunctions like "a", "an", "the", "if", "from", "to", "and", "or", "in", "on", "with") — keep these lowercase unless they're the first word
+- Do not use colons in the middle of a sentence — rephrase or use a period instead
+- Use `k` for thousands. Write `40k`, not `40,000`
 
 **Opener patterns**
 - "In today's fast-paced world…" / "In today's [any noun] world"
@@ -60,3 +62,7 @@ These are tells that make content read as AI-generated. Avoid all of them.
 - Short sentences are fine
 - Opinions and personal reasoning belong in the content
 - Don't over-explain things that are obvious from context
+
+## Cross-post linking
+
+- When referring to another blog post in the series, add a literal Markdown link to the relevant post or heading instead of referring to it by context alone
