@@ -23,3 +23,5 @@ pnpm-debug.log*
 
 # blog-cover skill scratch files
 public/cover-tmp/
+
+memory/

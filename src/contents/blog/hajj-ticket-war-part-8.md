@@ -122,13 +122,9 @@ Redis cannot become more permissive during a failover. A stale replica might con
 
 ## Expiry and withdrawal give seats back
 
-A [held reservation](/blog/hajj-ticket-war-part-6#one-rule-for-every-move) expires and a paid seat can be withdrawn. Those moves increase the number of available seats.
+A [held reservation](/blog/hajj-ticket-war-part-6#one-rule-for-every-move) expires and a paid seat can be withdrawn. Both moves return seats.
 
-The expiry job or withdrawal transaction should update Postgres first, then add the returned seats to Redis. A transaction that changes the counter in Postgres does so with the same conditional rules covered in [part 6](/blog/hajj-ticket-war-part-6#one-rule-for-every-move).
-
-Redis should add seats only after the Postgres move has committed. If it cannot do that, the reconciliation job will eventually replace the Redis value from the primary.
-
-The return operation must not run twice. The [reservation status change](/blog/hajj-ticket-war-part-6#one-rule-for-every-move) is the idempotency point. Only a successful move from `held` to `expired` or from `paid` to `withdrawn` releases those seats.
+Postgres updates the reservation and its quota counter in one transaction. After it commits, the worker applies the release to Redis. The conditional status change prevents a duplicate return, as [Part 6](/blog/hajj-ticket-war-part-6#one-rule-for-every-move) explains. If Redis misses the update, reconciliation rebuilds its counter from the primary. [Part 9](/blog/hajj-ticket-war-part-9#scheduling-the-expiry-attempt) covers the worker trigger and Postgres recovery sweep.
 
 ## Failover is a rebuild problem
 

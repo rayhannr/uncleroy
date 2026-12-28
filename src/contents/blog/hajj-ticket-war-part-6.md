@@ -111,7 +111,7 @@ For a reserve, this also requires `reserve_ack_at` to be filled in, the rule fro
 
 If no row is updated, the reservation already expired and the payment can't be used. That's the late payment case from [part 5](/blog/hajj-ticket-war-part-5#payment) and the money goes back.
 
-The payment update never looks at the clock. It only checks that the status is still `held`. `expires_at` just tells the expiry job when to move a reservation to `expired`. How the job picks rows comes in a later part.
+The payment update never looks at the clock. It only checks that the status is still `held`. `expires_at` gives the expiry worker its deadline. [Part 9](/blog/hajj-ticket-war-part-9#scheduling-the-expiry-attempt) explains how the worker is triggered and how Postgres catches missed messages.
 
 So if the job runs a few seconds late and a payment arrives in that time, the payment still works. The seat stays in `seats_taken` until the job moves the reservation, so nobody else could have taken it.
 

@@ -24,6 +24,7 @@ const pos = Astro.url.searchParams.get('pos') ?? 'center'
       .hero {
         background-image: var(--bg);
         background-position: var(--pos);
+        background-repeat: no-repeat;
         font-family: 'IM Fell DW Pica', serif;
       }
     </style>
@@ -31,7 +32,7 @@ const pos = Astro.url.searchParams.get('pos') ?? 'center'
   <body>
     <div class="hero h-screen bg-cover text-slate-50 text-8xl">
       <div class="backdrop-brightness-[.6] w-full h-full flex items-center justify-center backdrop-blur-[1px] text-center">
-        <p class="mx-60 lowercase text-balance">{title}</p>
+        <p class="mx-60 lowercase text-balance whitespace-pre-line">{title}</p>
       </div>
     </div>
   </body>

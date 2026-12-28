@@ -37,13 +37,3 @@ Helper skills already in this repo: `blog-cover` (builds a post cover from an Un
 
 - `human.md` in the repo root is raw source material for a project post, not documentation for this repo.
 - `plugins/` holds two local remark/rehype plugins wired into `astro.config.mjs`. They aren't npm packages.
-
-<!-- antislop:start -->
-## antislop
-
-For copy, UI, accessibility, mobile layout, or code-comment work, invoke the `antislop` skill (the core filter) and then the skill for the task: `antislop-copywriting`, `antislop-ui`, `antislop-human`, `antislop-layoutmobile`, or `antislop-code`. These are installed as Claude Code skills and invoked by name, not as files in this repo.
-
-For prose specifically, `antislop-copywriting` and `humanizer` overlap but catch different things. Running both on a post finds more than either alone.
-
-Before starting, ask when antislop applies: during the work, or as an audit after it's done.
-<!-- antislop:end -->
